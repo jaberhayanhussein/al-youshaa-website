@@ -1,0 +1,1875 @@
+/**
+ * Jaber UI - Design Tokens
+ * Version: 2.0.0
+ *
+ * Central design system variables
+ * These tokens can be overridden by the host project
+ */
+
+:root {
+  /* ============================================
+     COLORS - Primary Palette
+     ============================================ */
+
+  --jaber-primary: #3b82f6;
+  --jaber-primary-hover: #2563eb;
+  --jaber-primary-active: #1d4ed8;
+  --jaber-primary-light: #dbeafe;
+
+  --jaber-secondary: #8b5cf6;
+  --jaber-secondary-hover: #7c3aed;
+  --jaber-secondary-active: #6d28d9;
+  --jaber-secondary-light: #ede9fe;
+
+  --jaber-accent: var(--jaber-primary);
+  --jaber-accent-hover: var(--jaber-primary-hover);
+
+  /* ============================================
+     COLORS - Semantic
+     ============================================ */
+
+  --jaber-success: #10b981;
+  --jaber-success-light: #d1fae5;
+  --jaber-warning: #f59e0b;
+  --jaber-warning-light: #fef3c7;
+  --jaber-error: #ef4444;
+  --jaber-error-light: #fee2e2;
+  --jaber-info: #3b82f6;
+  --jaber-info-light: #dbeafe;
+
+  /* ============================================
+     COLORS - Neutrals
+     ============================================ */
+
+  --jaber-gray-50: #f9fafb;
+  --jaber-gray-100: #f3f4f6;
+  --jaber-gray-200: #e5e7eb;
+  --jaber-gray-300: #d1d5db;
+  --jaber-gray-400: #9ca3af;
+  --jaber-gray-500: #6b7280;
+  --jaber-gray-600: #4b5563;
+  --jaber-gray-700: #374151;
+  --jaber-gray-800: #1f2937;
+  --jaber-gray-900: #111827;
+
+  /* ============================================
+     COLORS - Text
+     ============================================ */
+
+  --jaber-text-primary: #1f2937;
+  --jaber-text-secondary: #6b7280;
+  --jaber-text-tertiary: #9ca3af;
+  --jaber-text-disabled: #d1d5db;
+  --jaber-text-inverse: #ffffff;
+
+  /* ============================================
+     COLORS - Surfaces
+     ============================================ */
+
+  --jaber-surface-primary: #ffffff;
+  --jaber-surface-secondary: #f9fafb;
+  --jaber-surface-tertiary: #f3f4f6;
+  --jaber-surface-hover: #f9fafb;
+  --jaber-surface-active: #f3f4f6;
+
+  /* ============================================
+     COLORS - Borders
+     ============================================ */
+
+  --jaber-border-light: #f3f4f6;
+  --jaber-border-default: #e5e7eb;
+  --jaber-border-medium: #d1d5db;
+  --jaber-border-strong: #9ca3af;
+  --jaber-border-focus: var(--jaber-primary);
+
+  /* ============================================
+     SPACING
+     ============================================ */
+
+  --jaber-space-0: 0;
+  --jaber-space-1: 0.25rem;   /* 4px */
+  --jaber-space-2: 0.5rem;    /* 8px */
+  --jaber-space-3: 0.75rem;   /* 12px */
+  --jaber-space-4: 1rem;      /* 16px */
+  --jaber-space-5: 1.25rem;   /* 20px */
+  --jaber-space-6: 1.5rem;    /* 24px */
+  --jaber-space-8: 2rem;      /* 32px */
+  --jaber-space-10: 2.5rem;   /* 40px */
+  --jaber-space-12: 3rem;     /* 48px */
+  --jaber-space-16: 4rem;     /* 64px */
+  --jaber-space-20: 5rem;     /* 80px */
+
+  /* ============================================
+     TYPOGRAPHY - Font Families
+     ============================================ */
+
+  --jaber-font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+                     'Helvetica Neue', Arial, sans-serif;
+  --jaber-font-mono: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono',
+                     Consolas, 'Courier New', monospace;
+
+  /* ============================================
+     TYPOGRAPHY - Font Sizes
+     ============================================ */
+
+  --jaber-text-xs: 0.75rem;    /* 12px */
+  --jaber-text-sm: 0.875rem;   /* 14px */
+  --jaber-text-base: 1rem;     /* 16px */
+  --jaber-text-lg: 1.125rem;   /* 18px */
+  --jaber-text-xl: 1.25rem;    /* 20px */
+  --jaber-text-2xl: 1.5rem;    /* 24px */
+  --jaber-text-3xl: 1.875rem;  /* 30px */
+  --jaber-text-4xl: 2.25rem;   /* 36px */
+  --jaber-text-5xl: 3rem;      /* 48px */
+
+  /* ============================================
+     TYPOGRAPHY - Font Weights
+     ============================================ */
+
+  --jaber-font-light: 300;
+  --jaber-font-normal: 400;
+  --jaber-font-medium: 500;
+  --jaber-font-semibold: 600;
+  --jaber-font-bold: 700;
+
+  /* ============================================
+     TYPOGRAPHY - Line Heights
+     ============================================ */
+
+  --jaber-leading-none: 1;
+  --jaber-leading-tight: 1.25;
+  --jaber-leading-snug: 1.375;
+  --jaber-leading-normal: 1.5;
+  --jaber-leading-relaxed: 1.625;
+  --jaber-leading-loose: 2;
+
+  /* ============================================
+     BORDER RADIUS
+     ============================================ */
+
+  --jaber-radius-none: 0;
+  --jaber-radius-sm: 0.25rem;   /* 4px */
+  --jaber-radius-base: 0.375rem; /* 6px */
+  --jaber-radius-md: 0.5rem;    /* 8px */
+  --jaber-radius-lg: 0.75rem;   /* 12px */
+  --jaber-radius-xl: 1rem;      /* 16px */
+  --jaber-radius-2xl: 1.5rem;   /* 24px */
+  --jaber-radius-full: 9999px;
+
+  /* ============================================
+     SHADOWS
+     ============================================ */
+
+  --jaber-shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --jaber-shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+                     0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --jaber-shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+                       0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --jaber-shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+                     0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --jaber-shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+                     0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --jaber-shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --jaber-shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+  --jaber-shadow-focus: 0 0 0 3px rgba(59, 130, 246, 0.3);
+
+  /* ============================================
+     TRANSITIONS
+     ============================================ */
+
+  --jaber-transition-fast: 0.1s ease;
+  --jaber-transition-base: 0.2s ease;
+  --jaber-transition-slow: 0.3s ease;
+  --jaber-transition-slower: 0.5s ease;
+
+  --jaber-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --jaber-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --jaber-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ============================================
+     Z-INDEX LAYERS
+     ============================================ */
+
+  --jaber-z-base: 0;
+  --jaber-z-dropdown: 1000;
+  --jaber-z-sticky: 1100;
+  --jaber-z-fixed: 1200;
+  --jaber-z-modal-backdrop: 1300;
+  --jaber-z-modal: 1400;
+  --jaber-z-popover: 1500;
+  --jaber-z-tooltip: 1600;
+
+  /* ============================================
+     BREAKPOINTS (for reference in JS)
+     ============================================ */
+
+  --jaber-breakpoint-sm: 640px;
+  --jaber-breakpoint-md: 768px;
+  --jaber-breakpoint-lg: 1024px;
+  --jaber-breakpoint-xl: 1280px;
+  --jaber-breakpoint-2xl: 1536px;
+}
+
+/* ============================================
+   DARK MODE SUPPORT
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Primary Colors - adjusted for dark mode */
+    --jaber-primary: #60a5fa;
+    --jaber-primary-hover: #3b82f6;
+    --jaber-primary-active: #2563eb;
+    --jaber-primary-light: #1e3a8a;
+
+    --jaber-secondary: #a78bfa;
+    --jaber-secondary-hover: #8b5cf6;
+    --jaber-secondary-active: #7c3aed;
+    --jaber-secondary-light: #4c1d95;
+
+    /* Semantic Colors */
+    --jaber-success: #34d399;
+    --jaber-success-light: #064e3b;
+    --jaber-warning: #fbbf24;
+    --jaber-warning-light: #78350f;
+    --jaber-error: #f87171;
+    --jaber-error-light: #7f1d1d;
+    --jaber-info: #60a5fa;
+    --jaber-info-light: #1e3a8a;
+
+    /* Text Colors */
+    --jaber-text-primary: #f9fafb;
+    --jaber-text-secondary: #d1d5db;
+    --jaber-text-tertiary: #9ca3af;
+    --jaber-text-disabled: #6b7280;
+    --jaber-text-inverse: #111827;
+
+    /* Surface Colors */
+    --jaber-surface-primary: #1f2937;
+    --jaber-surface-secondary: #374151;
+    --jaber-surface-tertiary: #4b5563;
+    --jaber-surface-hover: #374151;
+    --jaber-surface-active: #4b5563;
+
+    /* Border Colors */
+    --jaber-border-light: #374151;
+    --jaber-border-default: #4b5563;
+    --jaber-border-medium: #6b7280;
+    --jaber-border-strong: #9ca3af;
+
+    /* Shadows - softer in dark mode */
+    --jaber-shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --jaber-shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.4),
+                       0 1px 2px -1px rgba(0, 0, 0, 0.4);
+    --jaber-shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.4),
+                         0 2px 4px -2px rgba(0, 0, 0, 0.4);
+    --jaber-shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.4),
+                       0 4px 6px -4px rgba(0, 0, 0, 0.4);
+    --jaber-shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.4),
+                       0 8px 10px -6px rgba(0, 0, 0, 0.4);
+    --jaber-shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    --jaber-shadow-focus: 0 0 0 3px rgba(96, 165, 250, 0.4);
+  }
+}
+
+/* ============================================
+   UTILITY: Reduced Motion
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --jaber-transition-fast: 0s;
+    --jaber-transition-base: 0s;
+    --jaber-transition-slow: 0s;
+    --jaber-transition-slower: 0s;
+  }
+}
+/**
+ * Jaber UI - Core Styles
+ * Version: 2.0.0
+ *
+ * Base styles and resets for the component library
+ */
+
+/* ============================================
+   RESET & NORMALIZATION
+   ============================================ */
+
+.jaber-reset,
+.jaber-reset *,
+.jaber-reset *::before,
+.jaber-reset *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================================
+   BASE COMPONENT WRAPPER
+   ============================================ */
+
+[class^="jaber-"],
+[class*=" jaber-"] {
+  font-family: var(--jaber-font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+.jaber-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.jaber-focus-visible:focus-visible {
+  outline: 2px solid var(--jaber-border-focus);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   RTL SUPPORT
+   ============================================ */
+
+[dir="rtl"] .jaber-rtl-flip {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] [class^="jaber-"],
+[dir="rtl"] [class*=" jaber-"] {
+  direction: rtl;
+}
+
+/* ============================================
+   LAYOUT UTILITIES
+   ============================================ */
+
+.jaber-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--jaber-space-4);
+  padding-right: var(--jaber-space-4);
+}
+
+.jaber-container--sm {
+  max-width: 640px;
+}
+
+.jaber-container--md {
+  max-width: 768px;
+}
+
+.jaber-container--lg {
+  max-width: 1024px;
+}
+
+.jaber-container--xl {
+  max-width: 1280px;
+}
+
+.jaber-container--fluid {
+  max-width: 100%;
+}
+
+/* ============================================
+   DISPLAY UTILITIES
+   ============================================ */
+
+.jaber-flex {
+  display: flex;
+}
+
+.jaber-inline-flex {
+  display: inline-flex;
+}
+
+.jaber-grid {
+  display: grid;
+}
+
+.jaber-hidden {
+  display: none;
+}
+
+/* ============================================
+   FLEXBOX UTILITIES
+   ============================================ */
+
+.jaber-flex-row {
+  flex-direction: row;
+}
+
+.jaber-flex-col {
+  flex-direction: column;
+}
+
+.jaber-items-center {
+  align-items: center;
+}
+
+.jaber-items-start {
+  align-items: flex-start;
+}
+
+.jaber-items-end {
+  align-items: flex-end;
+}
+
+.jaber-justify-center {
+  justify-content: center;
+}
+
+.jaber-justify-between {
+  justify-content: space-between;
+}
+
+.jaber-justify-start {
+  justify-content: flex-start;
+}
+
+.jaber-justify-end {
+  justify-content: flex-end;
+}
+
+.jaber-gap-1 { gap: var(--jaber-space-1); }
+.jaber-gap-2 { gap: var(--jaber-space-2); }
+.jaber-gap-3 { gap: var(--jaber-space-3); }
+.jaber-gap-4 { gap: var(--jaber-space-4); }
+.jaber-gap-6 { gap: var(--jaber-space-6); }
+.jaber-gap-8 { gap: var(--jaber-space-8); }
+
+/* ============================================
+   TEXT UTILITIES
+   ============================================ */
+
+.jaber-text-left { text-align: left; }
+.jaber-text-center { text-align: center; }
+.jaber-text-right { text-align: right; }
+
+.jaber-text-primary { color: var(--jaber-text-primary); }
+.jaber-text-secondary { color: var(--jaber-text-secondary); }
+.jaber-text-tertiary { color: var(--jaber-text-tertiary); }
+
+.jaber-text-xs { font-size: var(--jaber-text-xs); }
+.jaber-text-sm { font-size: var(--jaber-text-sm); }
+.jaber-text-base { font-size: var(--jaber-text-base); }
+.jaber-text-lg { font-size: var(--jaber-text-lg); }
+.jaber-text-xl { font-size: var(--jaber-text-xl); }
+
+.jaber-font-light { font-weight: var(--jaber-font-light); }
+.jaber-font-normal { font-weight: var(--jaber-font-normal); }
+.jaber-font-medium { font-weight: var(--jaber-font-medium); }
+.jaber-font-semibold { font-weight: var(--jaber-font-semibold); }
+.jaber-font-bold { font-weight: var(--jaber-font-bold); }
+
+/* ============================================
+   RESPONSIVE UTILITIES
+   ============================================ */
+
+@media (max-width: 640px) {
+  .jaber-sm-hidden {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .jaber-md-hidden {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .jaber-lg-hidden {
+    display: none;
+  }
+}
+
+/* ============================================
+   ANIMATION UTILITIES
+   ============================================ */
+
+@keyframes jaber-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes jaber-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes jaber-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.jaber-animate-fade-in {
+  animation: jaber-fade-in var(--jaber-transition-base);
+}
+
+.jaber-animate-slide-up {
+  animation: jaber-slide-up var(--jaber-transition-base);
+}
+
+.jaber-animate-scale-in {
+  animation: jaber-scale-in var(--jaber-transition-base);
+}
+
+/* ============================================
+   TRANSITION UTILITIES
+   ============================================ */
+
+.jaber-transition {
+  transition: all var(--jaber-transition-base);
+}
+
+.jaber-transition-colors {
+  transition: color var(--jaber-transition-base),
+              background-color var(--jaber-transition-base),
+              border-color var(--jaber-transition-base);
+}
+
+.jaber-transition-transform {
+  transition: transform var(--jaber-transition-base);
+}
+
+.jaber-transition-opacity {
+  transition: opacity var(--jaber-transition-base);
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/**
+ * Jaber UI - Brand Mark Component
+ * Version: 2.0.0
+ *
+ * The geometric J letter mark - core brand identity
+ */
+
+.jaber-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--jaber-primary);
+  transition: color var(--jaber-transition-base),
+              transform var(--jaber-transition-base);
+}
+
+.jaber-brand-mark svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ============================================
+   SIZES
+   ============================================ */
+
+.jaber-brand-mark--xs {
+  width: 16px;
+  height: 16px;
+}
+
+.jaber-brand-mark--sm {
+  width: 20px;
+  height: 20px;
+}
+
+.jaber-brand-mark--md {
+  width: 24px;
+  height: 24px;
+}
+
+.jaber-brand-mark--lg {
+  width: 32px;
+  height: 32px;
+}
+
+.jaber-brand-mark--xl {
+  width: 48px;
+  height: 48px;
+}
+
+.jaber-brand-mark--2xl {
+  width: 64px;
+  height: 64px;
+}
+
+/* ============================================
+   STATES
+   ============================================ */
+
+.jaber-brand-mark:hover {
+  color: var(--jaber-primary-hover);
+  transform: scale(1.05);
+}
+
+.jaber-brand-mark:active {
+  transform: scale(0.98);
+}
+
+/* ============================================
+   COLOR VARIANTS
+   ============================================ */
+
+.jaber-brand-mark--primary {
+  color: var(--jaber-primary);
+}
+
+.jaber-brand-mark--secondary {
+  color: var(--jaber-secondary);
+}
+
+.jaber-brand-mark--current {
+  color: currentColor;
+}
+
+.jaber-brand-mark--inverse {
+  color: var(--jaber-text-inverse);
+}
+
+/* ============================================
+   ANIMATION
+   ============================================ */
+
+.jaber-brand-mark--animated {
+  animation: jaber-brand-pulse 2s ease-in-out infinite;
+}
+
+@keyframes jaber-brand-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+.jaber-brand-mark:focus-visible {
+  outline: 2px solid var(--jaber-border-focus);
+  outline-offset: 4px;
+  border-radius: var(--jaber-radius-sm);
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .jaber-brand-mark {
+    transition: none;
+  }
+
+  .jaber-brand-mark:hover {
+    transform: none;
+  }
+
+  .jaber-brand-mark--animated {
+    animation: none;
+  }
+}
+/**
+ * Jaber UI - Button Component
+ * Version: 2.0.0
+ *
+ * Flexible button component with multiple variants and sizes
+ */
+
+.jaber-button {
+  /* Base Styles */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--jaber-space-2);
+
+  /* Typography */
+  font-family: var(--jaber-font-sans);
+  font-size: var(--jaber-text-sm);
+  font-weight: var(--jaber-font-medium);
+  line-height: var(--jaber-leading-normal);
+  text-decoration: none;
+  white-space: nowrap;
+
+  /* Spacing */
+  padding: var(--jaber-space-2) var(--jaber-space-4);
+
+  /* Appearance */
+  border: 1px solid transparent;
+  border-radius: var(--jaber-radius-md);
+  cursor: pointer;
+  user-select: none;
+
+  /* Transitions */
+  transition: all var(--jaber-transition-base);
+
+  /* Reset */
+  background: none;
+  outline: none;
+}
+
+.jaber-button:focus-visible {
+  outline: 2px solid var(--jaber-border-focus);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   VARIANTS
+   ============================================ */
+
+/* Primary Button */
+.jaber-button--primary {
+  background-color: var(--jaber-primary);
+  color: var(--jaber-text-inverse);
+  border-color: var(--jaber-primary);
+}
+
+.jaber-button--primary:hover:not(:disabled) {
+  background-color: var(--jaber-primary-hover);
+  border-color: var(--jaber-primary-hover);
+  box-shadow: var(--jaber-shadow-sm);
+}
+
+.jaber-button--primary:active:not(:disabled) {
+  background-color: var(--jaber-primary-active);
+  border-color: var(--jaber-primary-active);
+  transform: translateY(1px);
+}
+
+/* Secondary Button */
+.jaber-button--secondary {
+  background-color: var(--jaber-secondary);
+  color: var(--jaber-text-inverse);
+  border-color: var(--jaber-secondary);
+}
+
+.jaber-button--secondary:hover:not(:disabled) {
+  background-color: var(--jaber-secondary-hover);
+  border-color: var(--jaber-secondary-hover);
+  box-shadow: var(--jaber-shadow-sm);
+}
+
+.jaber-button--secondary:active:not(:disabled) {
+  background-color: var(--jaber-secondary-active);
+  border-color: var(--jaber-secondary-active);
+  transform: translateY(1px);
+}
+
+/* Outline Button */
+.jaber-button--outline {
+  background-color: transparent;
+  color: var(--jaber-primary);
+  border-color: var(--jaber-primary);
+}
+
+.jaber-button--outline:hover:not(:disabled) {
+  background-color: var(--jaber-primary-light);
+  border-color: var(--jaber-primary-hover);
+  color: var(--jaber-primary-hover);
+}
+
+.jaber-button--outline:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+/* Ghost Button */
+.jaber-button--ghost {
+  background-color: transparent;
+  color: var(--jaber-text-secondary);
+  border-color: transparent;
+}
+
+.jaber-button--ghost:hover:not(:disabled) {
+  background-color: var(--jaber-surface-hover);
+  color: var(--jaber-text-primary);
+}
+
+.jaber-button--ghost:active:not(:disabled) {
+  background-color: var(--jaber-surface-active);
+  transform: translateY(1px);
+}
+
+/* Link Button */
+.jaber-button--link {
+  background-color: transparent;
+  color: var(--jaber-primary);
+  border-color: transparent;
+  padding: 0;
+  height: auto;
+}
+
+.jaber-button--link:hover:not(:disabled) {
+  color: var(--jaber-primary-hover);
+  text-decoration: underline;
+}
+
+/* Danger Button */
+.jaber-button--danger {
+  background-color: var(--jaber-error);
+  color: var(--jaber-text-inverse);
+  border-color: var(--jaber-error);
+}
+
+.jaber-button--danger:hover:not(:disabled) {
+  opacity: 0.9;
+  box-shadow: var(--jaber-shadow-sm);
+}
+
+/* ============================================
+   SIZES
+   ============================================ */
+
+.jaber-button--xs {
+  padding: var(--jaber-space-1) var(--jaber-space-2);
+  font-size: var(--jaber-text-xs);
+  gap: var(--jaber-space-1);
+}
+
+.jaber-button--sm {
+  padding: var(--jaber-space-2) var(--jaber-space-3);
+  font-size: var(--jaber-text-sm);
+  gap: var(--jaber-space-2);
+}
+
+.jaber-button--md {
+  padding: var(--jaber-space-2) var(--jaber-space-4);
+  font-size: var(--jaber-text-sm);
+  gap: var(--jaber-space-2);
+}
+
+.jaber-button--lg {
+  padding: var(--jaber-space-3) var(--jaber-space-6);
+  font-size: var(--jaber-text-base);
+  gap: var(--jaber-space-2);
+}
+
+.jaber-button--xl {
+  padding: var(--jaber-space-4) var(--jaber-space-8);
+  font-size: var(--jaber-text-lg);
+  gap: var(--jaber-space-3);
+}
+
+/* ============================================
+   STATES
+   ============================================ */
+
+.jaber-button:disabled,
+.jaber-button--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.jaber-button--loading {
+  position: relative;
+  color: transparent;
+  pointer-events: none;
+}
+
+.jaber-button--loading::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  top: 50%;
+  left: 50%;
+  margin-left: -8px;
+  margin-top: -8px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: jaber-button-spin 0.6s linear infinite;
+  color: inherit;
+}
+
+@keyframes jaber-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ============================================
+   FULL WIDTH
+   ============================================ */
+
+.jaber-button--block {
+  display: flex;
+  width: 100%;
+}
+
+/* ============================================
+   ICON BUTTONS
+   ============================================ */
+
+.jaber-button--icon-only {
+  padding: var(--jaber-space-2);
+  aspect-ratio: 1;
+}
+
+.jaber-button--icon-only.jaber-button--xs {
+  padding: var(--jaber-space-1);
+}
+
+.jaber-button--icon-only.jaber-button--sm {
+  padding: var(--jaber-space-2);
+}
+
+.jaber-button--icon-only.jaber-button--lg {
+  padding: var(--jaber-space-3);
+}
+
+.jaber-button--icon-only.jaber-button--xl {
+  padding: var(--jaber-space-4);
+}
+
+/* ============================================
+   BUTTON GROUP
+   ============================================ */
+
+.jaber-button-group {
+  display: inline-flex;
+  gap: 0;
+}
+
+.jaber-button-group .jaber-button {
+  border-radius: 0;
+  margin-left: -1px;
+}
+
+.jaber-button-group .jaber-button:first-child {
+  border-top-left-radius: var(--jaber-radius-md);
+  border-bottom-left-radius: var(--jaber-radius-md);
+  margin-left: 0;
+}
+
+.jaber-button-group .jaber-button:last-child {
+  border-top-right-radius: var(--jaber-radius-md);
+  border-bottom-right-radius: var(--jaber-radius-md);
+}
+
+.jaber-button-group .jaber-button:hover {
+  z-index: 1;
+}
+
+/* ============================================
+   RTL SUPPORT
+   ============================================ */
+
+[dir="rtl"] .jaber-button-group .jaber-button {
+  margin-left: 0;
+  margin-right: -1px;
+}
+
+[dir="rtl"] .jaber-button-group .jaber-button:first-child {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  border-top-right-radius: var(--jaber-radius-md);
+  border-bottom-right-radius: var(--jaber-radius-md);
+  margin-right: 0;
+}
+
+[dir="rtl"] .jaber-button-group .jaber-button:last-child {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border-top-left-radius: var(--jaber-radius-md);
+  border-bottom-left-radius: var(--jaber-radius-md);
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .jaber-button {
+    transition: none;
+  }
+
+  .jaber-button:active:not(:disabled) {
+    transform: none;
+  }
+
+  .jaber-button--loading::after {
+    animation: none;
+    border-top-color: currentColor;
+  }
+}
+/**
+ * Jaber UI - Badge Component
+ * Version: 2.0.0
+ *
+ * Small status indicators and labels
+ */
+
+.jaber-badge {
+  /* Base Styles */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--jaber-space-1);
+
+  /* Typography */
+  font-family: var(--jaber-font-sans);
+  font-size: var(--jaber-text-xs);
+  font-weight: var(--jaber-font-medium);
+  line-height: var(--jaber-leading-tight);
+  white-space: nowrap;
+
+  /* Spacing */
+  padding: var(--jaber-space-1) var(--jaber-space-2);
+
+  /* Appearance */
+  border-radius: var(--jaber-radius-full);
+  border: 1px solid transparent;
+
+  /* Transitions */
+  transition: all var(--jaber-transition-base);
+}
+
+/* ============================================
+   VARIANTS
+   ============================================ */
+
+/* Default / Neutral */
+.jaber-badge--default {
+  background-color: var(--jaber-gray-100);
+  color: var(--jaber-gray-700);
+}
+
+/* Primary */
+.jaber-badge--primary {
+  background-color: var(--jaber-primary-light);
+  color: var(--jaber-primary);
+  border-color: var(--jaber-primary);
+}
+
+/* Secondary */
+.jaber-badge--secondary {
+  background-color: var(--jaber-secondary-light);
+  color: var(--jaber-secondary);
+  border-color: var(--jaber-secondary);
+}
+
+/* Success */
+.jaber-badge--success {
+  background-color: var(--jaber-success-light);
+  color: var(--jaber-success);
+}
+
+/* Warning */
+.jaber-badge--warning {
+  background-color: var(--jaber-warning-light);
+  color: var(--jaber-warning);
+}
+
+/* Error / Danger */
+.jaber-badge--error {
+  background-color: var(--jaber-error-light);
+  color: var(--jaber-error);
+}
+
+/* Info */
+.jaber-badge--info {
+  background-color: var(--jaber-info-light);
+  color: var(--jaber-info);
+}
+
+/* ============================================
+   OUTLINE VARIANTS
+   ============================================ */
+
+.jaber-badge--outline {
+  background-color: transparent;
+  border-width: 1px;
+  border-style: solid;
+}
+
+.jaber-badge--outline.jaber-badge--default {
+  border-color: var(--jaber-gray-300);
+  color: var(--jaber-text-secondary);
+}
+
+.jaber-badge--outline.jaber-badge--primary {
+  border-color: var(--jaber-primary);
+  color: var(--jaber-primary);
+  background-color: transparent;
+}
+
+.jaber-badge--outline.jaber-badge--secondary {
+  border-color: var(--jaber-secondary);
+  color: var(--jaber-secondary);
+  background-color: transparent;
+}
+
+.jaber-badge--outline.jaber-badge--success {
+  border-color: var(--jaber-success);
+  color: var(--jaber-success);
+  background-color: transparent;
+}
+
+.jaber-badge--outline.jaber-badge--warning {
+  border-color: var(--jaber-warning);
+  color: var(--jaber-warning);
+  background-color: transparent;
+}
+
+.jaber-badge--outline.jaber-badge--error {
+  border-color: var(--jaber-error);
+  color: var(--jaber-error);
+  background-color: transparent;
+}
+
+/* ============================================
+   SOLID VARIANTS
+   ============================================ */
+
+.jaber-badge--solid.jaber-badge--primary {
+  background-color: var(--jaber-primary);
+  color: var(--jaber-text-inverse);
+  border-color: var(--jaber-primary);
+}
+
+.jaber-badge--solid.jaber-badge--secondary {
+  background-color: var(--jaber-secondary);
+  color: var(--jaber-text-inverse);
+  border-color: var(--jaber-secondary);
+}
+
+.jaber-badge--solid.jaber-badge--success {
+  background-color: var(--jaber-success);
+  color: white;
+}
+
+.jaber-badge--solid.jaber-badge--warning {
+  background-color: var(--jaber-warning);
+  color: white;
+}
+
+.jaber-badge--solid.jaber-badge--error {
+  background-color: var(--jaber-error);
+  color: white;
+}
+
+.jaber-badge--solid.jaber-badge--info {
+  background-color: var(--jaber-info);
+  color: white;
+}
+
+/* ============================================
+   SIZES
+   ============================================ */
+
+.jaber-badge--xs {
+  padding: 2px var(--jaber-space-1);
+  font-size: 10px;
+  gap: 2px;
+}
+
+.jaber-badge--sm {
+  padding: var(--jaber-space-1) var(--jaber-space-2);
+  font-size: var(--jaber-text-xs);
+  gap: var(--jaber-space-1);
+}
+
+.jaber-badge--md {
+  padding: var(--jaber-space-1) var(--jaber-space-3);
+  font-size: var(--jaber-text-sm);
+  gap: var(--jaber-space-1);
+}
+
+.jaber-badge--lg {
+  padding: var(--jaber-space-2) var(--jaber-space-4);
+  font-size: var(--jaber-text-sm);
+  gap: var(--jaber-space-2);
+}
+
+/* ============================================
+   WITH DOT INDICATOR
+   ============================================ */
+
+.jaber-badge--with-dot::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.jaber-badge--xs.jaber-badge--with-dot::before {
+  width: 4px;
+  height: 4px;
+}
+
+.jaber-badge--lg.jaber-badge--with-dot::before {
+  width: 8px;
+  height: 8px;
+}
+
+/* ============================================
+   REMOVABLE BADGE
+   ============================================ */
+
+.jaber-badge--removable {
+  padding-right: var(--jaber-space-1);
+}
+
+.jaber-badge__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  margin-left: var(--jaber-space-1);
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: var(--jaber-radius-sm);
+  color: currentColor;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity var(--jaber-transition-base),
+              background-color var(--jaber-transition-base);
+}
+
+.jaber-badge__close:hover {
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.jaber-badge__close:active {
+  transform: scale(0.9);
+}
+
+/* ============================================
+   PILL BADGE
+   ============================================ */
+
+.jaber-badge--pill {
+  border-radius: var(--jaber-radius-full);
+  padding-left: var(--jaber-space-3);
+  padding-right: var(--jaber-space-3);
+}
+
+/* ============================================
+   SQUARE BADGE
+   ============================================ */
+
+.jaber-badge--square {
+  border-radius: var(--jaber-radius-sm);
+}
+
+/* ============================================
+   UPPERCASE TEXT
+   ============================================ */
+
+.jaber-badge--uppercase {
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ============================================
+   RTL SUPPORT
+   ============================================ */
+
+[dir="rtl"] .jaber-badge--removable {
+  padding-right: var(--jaber-space-2);
+  padding-left: var(--jaber-space-1);
+}
+
+[dir="rtl"] .jaber-badge__close {
+  margin-left: 0;
+  margin-right: var(--jaber-space-1);
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+.jaber-badge__close:focus-visible {
+  outline: 2px solid var(--jaber-border-focus);
+  outline-offset: 1px;
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .jaber-badge {
+    transition: none;
+  }
+
+  .jaber-badge__close:active {
+    transform: none;
+  }
+}
+/**
+ * Jaber UI - Section Heading Component
+ * Version: 2.0.0
+ *
+ * Styled section headings with optional decorative elements
+ */
+
+.jaber-section-heading {
+  /* Layout */
+  display: flex;
+  flex-direction: column;
+  gap: var(--jaber-space-2);
+  margin-bottom: var(--jaber-space-6);
+}
+
+/* ============================================
+   TITLE
+   ============================================ */
+
+.jaber-section-heading__title {
+  /* Typography */
+  font-family: var(--jaber-font-sans);
+  font-size: var(--jaber-text-3xl);
+  font-weight: var(--jaber-font-bold);
+  line-height: var(--jaber-leading-tight);
+  color: var(--jaber-text-primary);
+  margin: 0;
+}
+
+/* ============================================
+   DESCRIPTION
+   ============================================ */
+
+.jaber-section-heading__description {
+  /* Typography */
+  font-size: var(--jaber-text-base);
+  font-weight: var(--jaber-font-normal);
+  line-height: var(--jaber-leading-relaxed);
+  color: var(--jaber-text-secondary);
+  margin: 0;
+  max-width: 65ch;
+}
+
+/* ============================================
+   DECORATOR
+   ============================================ */
+
+.jaber-section-heading__decorator {
+  width: 48px;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--jaber-primary) 0%,
+    var(--jaber-secondary) 100%
+  );
+  border-radius: var(--jaber-radius-full);
+  margin-bottom: var(--jaber-space-2);
+}
+
+/* Small decorator variant */
+.jaber-section-heading__decorator--sm {
+  width: 32px;
+  height: 3px;
+}
+
+/* Large decorator variant */
+.jaber-section-heading__decorator--lg {
+  width: 64px;
+  height: 5px;
+}
+
+/* Centered decorator */
+.jaber-section-heading__decorator--center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ============================================
+   ALIGNMENT VARIANTS
+   ============================================ */
+
+.jaber-section-heading--left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.jaber-section-heading--center {
+  align-items: center;
+  text-align: center;
+}
+
+.jaber-section-heading--center .jaber-section-heading__description {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.jaber-section-heading--right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+/* ============================================
+   SIZE VARIANTS
+   ============================================ */
+
+/* Small */
+.jaber-section-heading--sm .jaber-section-heading__title {
+  font-size: var(--jaber-text-2xl);
+}
+
+.jaber-section-heading--sm .jaber-section-heading__description {
+  font-size: var(--jaber-text-sm);
+}
+
+/* Medium (default) */
+.jaber-section-heading--md .jaber-section-heading__title {
+  font-size: var(--jaber-text-3xl);
+}
+
+.jaber-section-heading--md .jaber-section-heading__description {
+  font-size: var(--jaber-text-base);
+}
+
+/* Large */
+.jaber-section-heading--lg .jaber-section-heading__title {
+  font-size: var(--jaber-text-4xl);
+}
+
+.jaber-section-heading--lg .jaber-section-heading__description {
+  font-size: var(--jaber-text-lg);
+}
+
+/* Extra Large */
+.jaber-section-heading--xl .jaber-section-heading__title {
+  font-size: var(--jaber-text-5xl);
+}
+
+.jaber-section-heading--xl .jaber-section-heading__description {
+  font-size: var(--jaber-text-xl);
+}
+
+/* ============================================
+   WITH BADGE/TAG
+   ============================================ */
+
+.jaber-section-heading__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--jaber-space-2);
+  margin-bottom: var(--jaber-space-2);
+}
+
+/* ============================================
+   SUBTITLE VARIANT
+   ============================================ */
+
+.jaber-section-heading__subtitle {
+  font-size: var(--jaber-text-sm);
+  font-weight: var(--jaber-font-semibold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--jaber-primary);
+  margin-bottom: var(--jaber-space-1);
+}
+
+/* ============================================
+   DIVIDER VARIANT
+   ============================================ */
+
+.jaber-section-heading--with-divider {
+  padding-bottom: var(--jaber-space-4);
+  border-bottom: 1px solid var(--jaber-border-default);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .jaber-section-heading__title {
+    font-size: var(--jaber-text-2xl);
+  }
+
+  .jaber-section-heading--lg .jaber-section-heading__title {
+    font-size: var(--jaber-text-3xl);
+  }
+
+  .jaber-section-heading--xl .jaber-section-heading__title {
+    font-size: var(--jaber-text-4xl);
+  }
+
+  .jaber-section-heading__description {
+    font-size: var(--jaber-text-sm);
+  }
+}
+
+@media (max-width: 480px) {
+  .jaber-section-heading {
+    margin-bottom: var(--jaber-space-4);
+  }
+
+  .jaber-section-heading__title {
+    font-size: var(--jaber-text-xl);
+  }
+
+  .jaber-section-heading--lg .jaber-section-heading__title,
+  .jaber-section-heading--xl .jaber-section-heading__title {
+    font-size: var(--jaber-text-2xl);
+  }
+}
+
+/* ============================================
+   RTL SUPPORT
+   ============================================ */
+
+[dir="rtl"] .jaber-section-heading--left {
+  align-items: flex-end;
+  text-align: right;
+}
+
+[dir="rtl"] .jaber-section-heading--right {
+  align-items: flex-start;
+  text-align: left;
+}
+
+[dir="rtl"] .jaber-section-heading__decorator {
+  background: linear-gradient(
+    270deg,
+    var(--jaber-primary) 0%,
+    var(--jaber-secondary) 100%
+  );
+}
+
+/* ============================================
+   ANIMATION
+   ============================================ */
+
+.jaber-section-heading--animated .jaber-section-heading__title {
+  animation: jaber-fade-in var(--jaber-transition-slow);
+}
+
+.jaber-section-heading--animated .jaber-section-heading__description {
+  animation: jaber-fade-in var(--jaber-transition-slow) 0.1s;
+}
+
+.jaber-section-heading--animated .jaber-section-heading__decorator {
+  animation: jaber-section-heading-expand var(--jaber-transition-slow) 0.2s;
+}
+
+@keyframes jaber-section-heading-expand {
+  from {
+    width: 0;
+    opacity: 0;
+  }
+  to {
+    width: 48px;
+    opacity: 1;
+  }
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .jaber-section-heading--animated .jaber-section-heading__title,
+  .jaber-section-heading--animated .jaber-section-heading__description,
+  .jaber-section-heading--animated .jaber-section-heading__decorator {
+    animation: none;
+  }
+}
+/**
+ * Jaber UI - Credit Component
+ * Version: 2.0.0
+ *
+ * Developer signature/credit component
+ * Evolved from the original Jaber Signature System
+ */
+
+.jaber-credit {
+  /* Base Styles */
+  display: inline-flex;
+  align-items: center;
+  gap: var(--jaber-space-2);
+
+  /* Typography */
+  font-family: var(--jaber-font-sans);
+  font-size: var(--jaber-text-sm);
+  font-weight: var(--jaber-font-medium);
+  line-height: var(--jaber-leading-normal);
+  text-decoration: none;
+  color: var(--jaber-text-secondary);
+
+  /* Appearance */
+  padding: var(--jaber-space-2) var(--jaber-space-3);
+  background-color: var(--jaber-surface-primary);
+  border: 1px solid var(--jaber-border-default);
+  border-radius: var(--jaber-radius-md);
+  box-shadow: var(--jaber-shadow-xs);
+
+  /* Transitions */
+  transition: all var(--jaber-transition-base);
+}
+
+.jaber-credit:hover {
+  background-color: var(--jaber-surface-hover);
+  border-color: var(--jaber-primary);
+  color: var(--jaber-text-primary);
+  box-shadow: var(--jaber-shadow-sm);
+  transform: translateY(-1px);
+}
+
+.jaber-credit:active {
+  transform: translateY(0);
+}
+
+.jaber-credit:focus-visible {
+  outline: 2px solid var(--jaber-border-focus);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   MARK (Logo)
+   ============================================ */
+
+.jaber-credit__mark {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  color: var(--jaber-primary);
+  transition: transform var(--jaber-transition-base);
+}
+
+.jaber-credit:hover .jaber-credit__mark {
+  color: var(--jaber-primary-hover);
+  transform: scale(1.1);
+}
+
+/* ============================================
+   TEXT CONTENT
+   ============================================ */
+
+.jaber-credit__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+.jaber-credit__label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--jaber-text-tertiary);
+  font-weight: var(--jaber-font-semibold);
+}
+
+.jaber-credit__name {
+  color: inherit;
+  font-weight: var(--jaber-font-semibold);
+}
+
+/* ============================================
+   VARIANTS
+   ============================================ */
+
+/* Compact - Single Line */
+.jaber-credit--compact .jaber-credit__text {
+  flex-direction: row;
+  gap: var(--jaber-space-1);
+  align-items: center;
+}
+
+.jaber-credit--compact .jaber-credit__label {
+  display: none;
+}
+
+/* Minimal - No Border/Background */
+.jaber-credit--minimal {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  padding: var(--jaber-space-1) var(--jaber-space-2);
+}
+
+.jaber-credit--minimal:hover {
+  background-color: var(--jaber-surface-hover);
+  box-shadow: none;
+}
+
+/* Solid */
+.jaber-credit--solid {
+  background-color: var(--jaber-primary);
+  color: var(--jaber-text-inverse);
+  border-color: var(--jaber-primary);
+}
+
+.jaber-credit--solid:hover {
+  background-color: var(--jaber-primary-hover);
+  color: var(--jaber-text-inverse);
+}
+
+.jaber-credit--solid .jaber-credit__mark {
+  color: var(--jaber-text-inverse);
+}
+
+.jaber-credit--solid .jaber-credit__label {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Ghost - Transparent */
+.jaber-credit--ghost {
+  background-color: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.jaber-credit--ghost:hover {
+  border-color: var(--jaber-border-default);
+  box-shadow: var(--jaber-shadow-xs);
+}
+
+/* ============================================
+   SIZES
+   ============================================ */
+
+.jaber-credit--sm {
+  padding: var(--jaber-space-1) var(--jaber-space-2);
+  font-size: var(--jaber-text-xs);
+  gap: var(--jaber-space-1);
+}
+
+.jaber-credit--sm .jaber-credit__mark {
+  width: 16px;
+  height: 16px;
+}
+
+.jaber-credit--md {
+  padding: var(--jaber-space-2) var(--jaber-space-3);
+  font-size: var(--jaber-text-sm);
+  gap: var(--jaber-space-2);
+}
+
+.jaber-credit--md .jaber-credit__mark {
+  width: 20px;
+  height: 20px;
+}
+
+.jaber-credit--lg {
+  padding: var(--jaber-space-3) var(--jaber-space-4);
+  font-size: var(--jaber-text-base);
+  gap: var(--jaber-space-2);
+}
+
+.jaber-credit--lg .jaber-credit__mark {
+  width: 24px;
+  height: 24px;
+}
+
+/* ============================================
+   FOOTER PLACEMENT
+   ============================================ */
+
+.jaber-credit-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--jaber-space-4) var(--jaber-space-3);
+  margin-top: auto;
+}
+
+.jaber-credit-footer--left {
+  justify-content: flex-start;
+}
+
+.jaber-credit-footer--right {
+  justify-content: flex-end;
+}
+
+.jaber-credit-footer--center {
+  justify-content: center;
+}
+
+/* ============================================
+   RTL SUPPORT
+   ============================================ */
+
+[dir="rtl"] .jaber-credit {
+  direction: rtl;
+}
+
+[dir="rtl"] .jaber-credit__text {
+  text-align: right;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 480px) {
+  .jaber-credit {
+    font-size: var(--jaber-text-xs);
+    padding: var(--jaber-space-1) var(--jaber-space-2);
+  }
+
+  .jaber-credit__mark {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .jaber-credit,
+  .jaber-credit__mark {
+    transition: none;
+  }
+
+  .jaber-credit:hover {
+    transform: none;
+  }
+
+  .jaber-credit:hover .jaber-credit__mark {
+    transform: none;
+  }
+}

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="اليوشع للاتصالات - متجر متخصص في صيانة الهواتف، بيع وشراء الموبايلات، والإكسسوارات. كل ما يخص هاتفك في مكان واحد.">
+    <meta name="keywords" content="صيانة هواتف, بيع موبايلات, إكسسوارات موبايل, اليوشع للاتصالات">
+    <title>اليوشع للاتصالات - كل ما يخص هاتفك في مكان واحد</title>
+
+    <!-- Google Fonts - Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Jaber UI Component Library -->
+    <link rel="stylesheet" href="jaber-ui/jaber-ui.css">
+    <link rel="stylesheet" href="jaber-ui/jaber-ui-theme.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__data">
+                <a href="#" class="nav__logo">
+                    <img src="assets/images/logo.jpg" alt="شعار اليوشع للاتصالات" class="nav__logo-img">
+                    <span class="nav__logo-text">اليوشع للاتصالات</span>
+                </a>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active">الرئيسية</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">خدماتنا</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">من نحن</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#gallery" class="nav__link">معرض الأعمال</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">تواصل معنا</a>
+                    </li>
+                </ul>
+
+                <div class="nav__close" id="nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+            </div>
+
+            <a href="#contact" class="nav__cta btn btn--primary jaber-button jaber-button--primary jaber-button--md">
+                <i class="fa-solid fa-phone"></i>
+                اتصل بنا
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__container container">
+            <div class="hero__content">
+                <div class="hero__badge">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <span>خدمات متكاملة للهواتف</span>
+                </div>
+
+                <h1 class="hero__title">
+                    كل ما يخص هاتفك..
+                    <span class="hero__title--accent">في مكان واحد</span>
+                </h1>
+
+                <p class="hero__description">
+                    من صيانة الهواتف إلى بيع وشراء الأجهزة والإكسسوارات، نقدم لك خدمات تهتم بتفاصيل هاتفك.
+                </p>
+
+                <div class="hero__buttons">
+                    <a href="#services" class="btn btn--primary btn--large jaber-button jaber-button--primary jaber-button--lg">
+                        <i class="fa-solid fa-compass"></i>
+                        اكتشف خدماتنا
+                    </a>
+                    <a href="#contact" class="btn btn--outline btn--large jaber-button jaber-button--outline jaber-button--lg">
+                        <i class="fa-solid fa-comment-dots"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero__image">
+                <div class="hero__image-wrapper">
+                    <img src="assets/images/logo.jpg" alt="اليوشع للاتصالات" class="hero__img">
+                    <div class="hero__decoration hero__decoration--1"></div>
+                    <div class="hero__decoration hero__decoration--2"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section__header jaber-section-heading jaber-section-heading--center">
+                <span class="section__subtitle jaber-section-heading__subtitle">ماذا نقدم</span>
+                <div class="jaber-section-heading__decorator jaber-section-heading__decorator--center"></div>
+                <h2 class="section__title jaber-section-heading__title">خدماتنا</h2>
+                <p class="section__description jaber-section-heading__description">
+                    نوفر مجموعة متنوعة من الخدمات المتخصصة في مجال الهواتف المحمولة
+                </p>
+            </div>
+
+            <div class="services__grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="service-card__title">صيانة الهواتف</h3>
+                    <p class="service-card__description">
+                        خدمات صيانة وإصلاح الهواتف ومعالجة المشكلات التقنية بعناية واحترافية
+                    </p>
+                    <ul class="service-card__features">
+                        <li><i class="fa-solid fa-check"></i> إصلاح الشاشات</li>
+                        <li><i class="fa-solid fa-check"></i> صيانة البطاريات</li>
+                        <li><i class="fa-solid fa-check"></i> حل المشاكل البرمجية</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card service-card--featured">
+                    <div class="service-card__badge">
+                        <span class="jaber-badge jaber-badge--solid jaber-badge--primary jaber-badge--md">الأكثر طلباً</span>
+                    </div>
+                    <div class="service-card__icon">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3 class="service-card__title">بيع وشراء الموبايلات</h3>
+                    <p class="service-card__description">
+                        خيارات متنوعة من الهواتف الذكية مع خدمات البيع والشراء والاستبدال
+                    </p>
+                    <ul class="service-card__features">
+                        <li><i class="fa-solid fa-check"></i> أجهزة متنوعة</li>
+                        <li><i class="fa-solid fa-check"></i> شراء الأجهزة المستعملة</li>
+                        <li><i class="fa-solid fa-check"></i> خدمة الاستبدال</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fa-solid fa-headphones"></i>
+                    </div>
+                    <h3 class="service-card__title">الإكسسوارات</h3>
+                    <p class="service-card__description">
+                        مستلزمات وإكسسوارات متنوعة لهاتفك من أغطية وشواحن وسماعات وغيرها
+                    </p>
+                    <ul class="service-card__features">
+                        <li><i class="fa-solid fa-check"></i> أغطية حماية</li>
+                        <li><i class="fa-solid fa-check"></i> شواحن ووصلات</li>
+                        <li><i class="fa-solid fa-check"></i> سماعات وملحقات</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about__container">
+                <div class="about__image">
+                    <div class="about__image-wrapper">
+                        <img src="assets/images/logo.jpg" alt="عن اليوشع للاتصالات" class="about__img">
+                        <div class="about__stats">
+                            <div class="about__stat">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                                <div class="about__stat-content">
+                                    <h4>خدمات متكاملة</h4>
+                                    <p>كل احتياجاتك في مكان واحد</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__content">
+                    <div class="jaber-section-heading jaber-section-heading--right" style="text-align: right;">
+                        <span class="section__subtitle jaber-section-heading__subtitle">تعرف علينا</span>
+                        <div class="jaber-section-heading__decorator jaber-section-heading__decorator--right"></div>
+                        <h2 class="section__title jaber-section-heading__title">من نحن</h2>
+                    </div>
+                    <p class="about__text">
+                        <strong>اليوشع للاتصالات</strong> هو متجر متخصص في تقديم خدمات شاملة للهواتف المحمولة. نحن نركز على توفير تجربة متميزة للعملاء من خلال خدمات الصيانة والإصلاح، بالإضافة إلى توفير خيارات متنوعة من الأجهزة والإكسسوارات.
+                    </p>
+                    <p class="about__text">
+                        نسعى دائماً لتقديم خدمات تلبي احتياجات عملائنا وتهتم بتفاصيل أجهزتهم، مع الحرص على توفير بيئة مريحة وسهولة في التواصل والاستفسار.
+                    </p>
+
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div class="about__feature-content">
+                                <h4>الاهتمام بالتفاصيل</h4>
+                                <p>نهتم بكل تفصيلة في جهازك</p>
+                            </div>
+                        </div>
+
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <i class="fa-solid fa-handshake"></i>
+                            </div>
+                            <div class="about__feature-content">
+                                <h4>خدمة العملاء</h4>
+                                <p>نضع احتياجاتك في المقدمة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose section section--alt">
+        <div class="container">
+            <div class="section__header jaber-section-heading jaber-section-heading--center">
+                <span class="section__subtitle jaber-section-heading__subtitle">مميزاتنا</span>
+                <div class="jaber-section-heading__decorator jaber-section-heading__decorator--center"></div>
+                <h2 class="section__title jaber-section-heading__title">لماذا تختار اليوشع للاتصالات؟</h2>
+                <p class="section__description jaber-section-heading__description">
+                    نقدم لك تجربة متميزة من خلال مجموعة من المميزات
+                </p>
+            </div>
+
+            <div class="features__grid">
+                <div class="feature-box">
+                    <div class="feature-box__icon">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <h3 class="feature-box__title">الاهتمام باحتياجات العميل</h3>
+                    <p class="feature-box__description">
+                        نضع احتياجاتك ومتطلباتك في المقدمة ونسعى لتحقيق رضاك
+                    </p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-box__icon">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="feature-box__title">تنوع الخدمات</h3>
+                    <p class="feature-box__description">
+                        كل ما تحتاجه لهاتفك من صيانة وبيع وإكسسوارات في مكان واحد
+                    </p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-box__icon">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h3 class="feature-box__title">سهولة التواصل</h3>
+                    <p class="feature-box__description">
+                        يمكنك التواصل معنا والاستفسار عن خدماتنا بكل سهولة ويسر
+                    </p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-box__icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <h3 class="feature-box__title">الاهتمام بالتفاصيل</h3>
+                    <p class="feature-box__description">
+                        نهتم بكل تفصيلة في جهازك لضمان أفضل خدمة ممكنة
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section__header jaber-section-heading jaber-section-heading--center">
+                <span class="section__subtitle jaber-section-heading__subtitle">أعمالنا</span>
+                <div class="jaber-section-heading__decorator jaber-section-heading__decorator--center"></div>
+                <h2 class="section__title jaber-section-heading__title">معرض الأعمال</h2>
+                <p class="section__description jaber-section-heading__description">
+                    نماذج من خدماتنا ومنتجاتنا
+                </p>
+            </div>
+
+            <div class="gallery__grid">
+                <div class="gallery__item gallery__item--large">
+                    <img src="assets/images/logo.jpg" alt="متجر اليوشع للاتصالات" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <i class="fa-solid fa-store"></i>
+                        <h4>المتجر</h4>
+                    </div>
+                </div>
+
+                <div class="gallery__item">
+                    <img src="assets/images/logo.jpg" alt="صيانة الهواتف" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        <h4>خدمات الصيانة</h4>
+                    </div>
+                </div>
+
+                <div class="gallery__item">
+                    <img src="assets/images/logo.jpg" alt="الهواتف المحمولة" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <h4>الأجهزة</h4>
+                    </div>
+                </div>
+
+                <div class="gallery__item">
+                    <img src="assets/images/logo.jpg" alt="إكسسوارات الهواتف" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <i class="fa-solid fa-headphones"></i>
+                        <h4>الإكسسوارات</h4>
+                    </div>
+                </div>
+
+                <div class="gallery__item">
+                    <img src="assets/images/logo.jpg" alt="أعمال الصيانة" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <i class="fa-solid fa-wrench"></i>
+                        <h4>أعمال الإصلاح</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section section--alt" id="contact">
+        <div class="container">
+            <div class="section__header jaber-section-heading jaber-section-heading--center">
+                <span class="section__subtitle jaber-section-heading__subtitle">ابقَ على تواصل</span>
+                <div class="jaber-section-heading__decorator jaber-section-heading__decorator--center"></div>
+                <h2 class="section__title jaber-section-heading__title">تواصل معنا</h2>
+                <p class="section__description jaber-section-heading__description">
+                    نحن هنا للإجابة على استفساراتك وخدمتك
+                </p>
+            </div>
+
+            <div class="contact__container">
+                <div class="contact__info">
+                    <h3 class="contact__info-title">معلومات التواصل</h3>
+                    <p class="contact__info-text">
+                        يسعدنا تواصلك معنا من خلال القنوات التالية
+                    </p>
+
+                    <div class="contact__methods">
+                        <a href="#" class="contact__method" id="whatsapp-link">
+                            <div class="contact__method-icon contact__method-icon--whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div class="contact__method-content">
+                                <h4>واتساب</h4>
+                                <p id="whatsapp-display">سيتم إضافة الرقم قريباً</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="contact__method" id="instagram-link" target="_blank" rel="noopener noreferrer">
+                            <div class="contact__method-icon contact__method-icon--instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                            <div class="contact__method-content">
+                                <h4>إنستغرام</h4>
+                                <p id="instagram-display">سيتم إضافة الحساب قريباً</p>
+                            </div>
+                        </a>
+
+                        <div class="contact__method">
+                            <div class="contact__method-icon contact__method-icon--location">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact__method-content">
+                                <h4>العنوان</h4>
+                                <p id="address-display">سيتم إضافة العنوان قريباً</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__method">
+                            <div class="contact__method-icon contact__method-icon--clock">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div class="contact__method-content">
+                                <h4>ساعات العمل</h4>
+                                <p id="hours-display">سيتم إضافة ساعات العمل قريباً</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__map">
+                    <h3 class="contact__map-title">موقعنا</h3>
+                    <div class="contact__map-wrapper" id="map-container">
+                        <div class="contact__map-placeholder">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <p>سيتم إضافة خريطة الموقع قريباً</p>
+                            <a href="#" class="btn btn--primary btn--small" id="map-link" style="display: none;" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-solid fa-map-marked-alt"></i>
+                                عرض في خرائط جوجل
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__container">
+                <div class="footer__about">
+                    <div class="footer__logo">
+                        <img src="assets/images/logo.jpg" alt="شعار اليوشع للاتصالات" class="footer__logo-img">
+                        <span class="footer__logo-text">اليوشع للاتصالات</span>
+                    </div>
+                    <p class="footer__description">
+                        متجر متخصص في تقديم خدمات شاملة للهواتف المحمولة من صيانة وبيع وشراء وإكسسوارات. كل ما يخص هاتفك في مكان واحد.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" id="footer-whatsapp" aria-label="واتساب">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" id="footer-instagram" target="_blank" rel="noopener noreferrer" aria-label="إنستغرام">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__links">
+                    <h4 class="footer__title">روابط سريعة</h4>
+                    <ul class="footer__list">
+                        <li><a href="#home" class="footer__link">الرئيسية</a></li>
+                        <li><a href="#services" class="footer__link">خدماتنا</a></li>
+                        <li><a href="#about" class="footer__link">من نحن</a></li>
+                        <li><a href="#gallery" class="footer__link">معرض الأعمال</a></li>
+                        <li><a href="#contact" class="footer__link">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__services">
+                    <h4 class="footer__title">خدماتنا</h4>
+                    <ul class="footer__list">
+                        <li><a href="#services" class="footer__link">صيانة الهواتف</a></li>
+                        <li><a href="#services" class="footer__link">بيع وشراء الموبايلات</a></li>
+                        <li><a href="#services" class="footer__link">الإكسسوارات</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__contact">
+                    <h4 class="footer__title">تواصل معنا</h4>
+                    <ul class="footer__list">
+                        <li class="footer__contact-item">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span id="footer-whatsapp-number">سيتم الإضافة قريباً</span>
+                        </li>
+                        <li class="footer__contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span id="footer-address">سيتم الإضافة قريباً</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; <span id="current-year"></span> اليوشع للاتصالات. جميع الحقوق محفوظة.
+                </p>
+
+                <!-- Developer Credit - Jaber UI Component -->
+                <div class="jaber-credit-footer jaber-credit-footer--center" style="margin-top: 1.5rem;">
+                    <a href="https://comforting-griffin-76ce4f.netlify.app/"
+                       class="jaber-credit jaber-credit--md"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Visit Jaber's Portfolio">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="currentColor" class="jaber-credit__mark">
+                            <path d="M30 20 L60 20 L60 65 Q60 80 45 80 Q30 80 30 65 L30 55 L40 55 L40 65 Q40 70 45 70 Q50 70 50 65 L50 30 L30 30 Z" />
+                            <rect x="35" y="20" width="4" height="6" />
+                            <rect x="46" y="20" width="4" height="6" />
+                        </svg>
+                        <span class="jaber-credit__text">
+                            <span class="jaber-credit__label">Designed & Developed by</span>
+                            <span class="jaber-credit__name">Jaber</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="العودة للأعلى">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript Files -->
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

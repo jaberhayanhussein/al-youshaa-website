@@ -1,0 +1,197 @@
+/**
+ * Jaber UI Theme Customization for Al-Yoshua Communications
+ *
+ * This file overrides Jaber UI design tokens to match Al-Yoshua's brand identity
+ */
+
+:root {
+  /* ============================================
+     PRIMARY COLORS - Al-Yoshua Brand
+     ============================================ */
+
+  /* Override Jaber UI primary colors with Al-Yoshua red */
+  --jaber-primary: #C62828;
+  --jaber-primary-hover: #B71C1C;
+  --jaber-primary-active: #B71C1C;
+  --jaber-primary-light: #FFEBEE;
+
+  /* Keep secondary as is or adapt */
+  --jaber-secondary: #C62828;
+  --jaber-secondary-hover: #B71C1C;
+  --jaber-secondary-active: #B71C1C;
+  --jaber-secondary-light: #FFEBEE;
+
+  --jaber-accent: #C62828;
+  --jaber-accent-hover: #B71C1C;
+
+  /* ============================================
+     TEXT COLORS - Al-Yoshua Style
+     ============================================ */
+
+  --jaber-text-primary: #202124;
+  --jaber-text-secondary: #5F6368;
+  --jaber-text-tertiary: #9AA0A6;
+  --jaber-text-inverse: #FFFFFF;
+
+  /* ============================================
+     SURFACES - Al-Yoshua Background
+     ============================================ */
+
+  --jaber-surface-primary: #FFFFFF;
+  --jaber-surface-secondary: #F7F7F7;
+  --jaber-surface-tertiary: #F7F7F7;
+
+  /* ============================================
+     BORDERS
+     ============================================ */
+
+  --jaber-border-default: #E8EAED;
+  --jaber-border-focus: #C62828;
+
+  /* ============================================
+     SHADOWS - Match Al-Yoshua
+     ============================================ */
+
+  --jaber-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --jaber-shadow-base: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --jaber-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --jaber-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --jaber-shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.15);
+
+  /* ============================================
+     TYPOGRAPHY - Cairo Font
+     ============================================ */
+
+  --jaber-font-sans: 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, Arial, sans-serif;
+}
+
+/* ============================================
+   COMPONENT SPECIFIC OVERRIDES
+   ============================================ */
+
+/* Credit Component - Keep subtle in footer */
+.jaber-credit {
+  color: var(--jaber-text-secondary);
+}
+
+.jaber-credit:hover {
+  color: var(--jaber-primary);
+}
+
+.jaber-credit__mark {
+  transition: transform 0.3s ease;
+}
+
+.jaber-credit:hover .jaber-credit__mark {
+  transform: scale(1.1);
+}
+
+/* Buttons - Match Al-Yoshua style */
+.jaber-button--primary {
+  background-color: #C62828;
+  border-color: #C62828;
+  box-shadow: 0 4px 12px rgba(198, 40, 40, 0.25);
+}
+
+.jaber-button--primary:hover:not(:disabled) {
+  background-color: #B71C1C;
+  border-color: #B71C1C;
+  box-shadow: 0 6px 16px rgba(183, 28, 28, 0.35);
+}
+
+.jaber-button--outline {
+  border-color: #C62828;
+  color: #C62828;
+}
+
+.jaber-button--outline:hover:not(:disabled) {
+  background-color: rgba(198, 40, 40, 0.05);
+  border-color: #B71C1C;
+  color: #B71C1C;
+}
+
+/* Ensure buttons work well in existing layout */
+.btn.jaber-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Badges - Al-Yoshua themed */
+.jaber-badge--primary {
+  background-color: #FFEBEE;
+  color: #C62828;
+}
+
+.jaber-badge--solid.jaber-badge--primary {
+  background-color: #C62828;
+  color: #FFFFFF;
+}
+
+/* Make badge fit well in service card */
+.service-card__badge .jaber-badge {
+  display: inline-flex;
+}
+
+/* Section Headings - Match existing style */
+.jaber-section-heading__decorator {
+  background: linear-gradient(135deg, #C62828 0%, #E53935 100%);
+}
+
+.jaber-section-heading__title {
+  color: #202124;
+}
+
+.jaber-section-heading__subtitle {
+  color: #C62828;
+  font-weight: 600;
+}
+
+.jaber-section-heading__description {
+  color: #5F6368;
+}
+
+/* Ensure section headings integrate with existing headers */
+.section__header.jaber-section-heading {
+  margin-bottom: 3rem;
+}
+
+.section__header.jaber-section-heading .section__title {
+  margin-bottom: 1rem;
+}
+
+.section__header.jaber-section-heading .section__subtitle {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.section__header.jaber-section-heading .section__description {
+  margin-top: 1rem;
+}
+
+/* Brand Mark - Use Al-Yoshua red for primary variant */
+.jaber-brand-mark--primary {
+  color: #C62828;
+}
+
+.jaber-brand-mark--secondary {
+  color: #B71C1C;
+}
+
+/* RTL Support enhancements */
+[dir="rtl"] .jaber-section-heading--right .jaber-section-heading__decorator {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+/* Credit Footer Styling */
+.jaber-credit-footer {
+  padding: 1rem 0;
+}
+
+.jaber-credit-footer--center {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
